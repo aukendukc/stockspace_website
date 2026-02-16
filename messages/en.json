@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "title": "StockSpace | Smarter Stock Insights. One Simple Space.",
+    "description": "AI-powered stock news aggregation. Get real-time market data, smart news summaries, and personalized watchlists—all in one app."
+  },
+  "nav": {
+    "languageSwitcher": "Language"
+  },
+  "hero": {
+    "headline": "Smarter Stock Insights. One Simple Space.",
+    "subtitle": "AI-powered stock news aggregation at your fingertips. Get real-time market data, intelligent news summaries, and personalized watchlists—all in one beautifully designed app.",
+    "appStore": "Download on the App Store",
+    "googlePlay": "Get it on Google Play"
+  },
+  "features": {
+    "title": "Features",
+    "realtime": {
+      "title": "Real-Time Market Data",
+      "description": "Track stock prices, indices, and market movements in real time. Stay informed with live updates delivered straight to your device."
+    },
+    "ai": {
+      "title": "AI-Powered News Summaries",
+      "description": "Cut through the noise. Our AI aggregates and summarizes financial news so you get the insights that matter, without the clutter."
+    },
+    "watchlist": {
+      "title": "Personalized Watchlists",
+      "description": "Build custom watchlists and get tailored alerts. Focus on what matters to your portfolio."
+    }
+  },
+  "screenshots": {
+    "title": "See StockSpace in Action"
+  },
+  "howItWorks": {
+    "title": "How It Works",
+    "step1": {
+      "title": "Download",
+      "description": "Get the app from App Store or Google Play. It's free."
+    },
+    "step2": {
+      "title": "Add Stocks",
+      "description": "Create your watchlist with stocks you care about."
+    },
+    "step3": {
+      "title": "Get Insights",
+      "description": "Receive AI-powered summaries and real-time updates."
+    }
+  },
+  "cta": {
+    "headline": "Start Investing Smarter Today.",
+    "subtitle": "Join thousands of investors who stay ahead with StockSpace.",
+    "appStore": "Download on the App Store",
+    "googlePlay": "Get it on Google Play"
+  },
+  "footer": {
+    "copyright": "© StockSpace. All rights reserved."
+  }
+}

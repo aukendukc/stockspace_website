@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "title": "StockSpace | 株情報を、もっとシンプルに。",
+    "description": "AIによる株価ニュースの集約。リアルタイム市場データ、スマートなニュース要約、パーソナライズされたウォッチリストを1つのアプリで。"
+  },
+  "nav": {
+    "languageSwitcher": "言語"
+  },
+  "hero": {
+    "headline": "株情報を、もっとシンプルに。",
+    "subtitle": "AIによる株価ニュースの集約。リアルタイムの市場データ、スマートなニュース要約、パーソナライズされたウォッチリストを、美しく設計された1つのアプリで。",
+    "appStore": "App Storeからダウンロード",
+    "googlePlay": "Google Playで手に入れる"
+  },
+  "features": {
+    "title": "機能",
+    "realtime": {
+      "title": "リアルタイム市場データ",
+      "description": "株価、指数、市場の動きをリアルタイムで追跡。ライブ更新をお届けします。"
+    },
+    "ai": {
+      "title": "AIニュース要約",
+      "description": "情報の洪水をスマートに整理。AIが金融ニュースを集約・要約し、大切なインサイトだけをお届けします。"
+    },
+    "watchlist": {
+      "title": "パーソナライズされたウォッチリスト",
+      "description": "カスタムウォッチリストを作成し、パーソナライズされたアラートを受け取れます。ポートフォリオに集中できます。"
+    }
+  },
+  "screenshots": {
+    "title": "StockSpaceの使い方"
+  },
+  "howItWorks": {
+    "title": "使い方",
+    "step1": {
+      "title": "ダウンロード",
+      "description": "App StoreまたはGoogle Playからアプリを取得。無料です。"
+    },
+    "step2": {
+      "title": "銘柄を追加",
+      "description": "気になる銘柄でウォッチリストを作成。"
+    },
+    "step3": {
+      "title": "インサイトを取得",
+      "description": "AIによる要約とリアルタイム更新を受け取る。"
+    }
+  },
+  "cta": {
+    "headline": "今日から、もっとスマートに投資を。",
+    "subtitle": "StockSpaceで先を行く数千人の投資家に参加しよう。",
+    "appStore": "App Storeからダウンロード",
+    "googlePlay": "Google Playで手に入れる"
+  },
+  "footer": {
+    "copyright": "© StockSpace. All rights reserved."
+  }
+}

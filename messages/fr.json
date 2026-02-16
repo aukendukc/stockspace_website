@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "title": "StockSpace | Des analyses boursières plus intelligentes. En toute simplicité.",
+    "description": "Agrégation de nouvelles boursières par IA. Données de marché en temps réel, résumés intelligents et listes de suivi personnalisées—tout dans une seule app."
+  },
+  "nav": {
+    "languageSwitcher": "Langue"
+  },
+  "hero": {
+    "headline": "Des analyses boursières plus intelligentes. En toute simplicité.",
+    "subtitle": "L'agrégation de nouvelles boursières par IA à portée de main. Données de marché en temps réel, résumés intelligents et listes de suivi personnalisées—le tout dans une application élégante.",
+    "appStore": "Télécharger sur l'App Store",
+    "googlePlay": "Disponible sur Google Play"
+  },
+  "features": {
+    "title": "Fonctionnalités",
+    "realtime": {
+      "title": "Données de marché en temps réel",
+      "description": "Suivez les cours, les indices et les mouvements du marché en direct. Restez informé avec des mises à jour livrées sur votre appareil."
+    },
+    "ai": {
+      "title": "Résumés de nouvelles par IA",
+      "description": "Faites le tri dans le bruit. Notre IA agrège et résume les actualités financières pour vous donner les informations pertinentes, sans encombrement."
+    },
+    "watchlist": {
+      "title": "Listes de suivi personnalisées",
+      "description": "Créez des listes de suivi personnalisées et recevez des alertes adaptées. Concentrez-vous sur ce qui compte pour votre portefeuille."
+    }
+  },
+  "screenshots": {
+    "title": "StockSpace en action"
+  },
+  "howItWorks": {
+    "title": "Comment ça marche",
+    "step1": {
+      "title": "Télécharger",
+      "description": "Obtenez l'app sur l'App Store ou Google Play. C'est gratuit."
+    },
+    "step2": {
+      "title": "Ajouter des actions",
+      "description": "Créez votre liste de suivi avec les actions qui vous intéressent."
+    },
+    "step3": {
+      "title": "Obtenir des insights",
+      "description": "Recevez des résumés par IA et des mises à jour en temps réel."
+    }
+  },
+  "cta": {
+    "headline": "Commencez à investir plus intelligemment dès aujourd'hui.",
+    "subtitle": "Rejoignez des milliers d'investisseurs qui restent en avance avec StockSpace.",
+    "appStore": "Télécharger sur l'App Store",
+    "googlePlay": "Disponible sur Google Play"
+  },
+  "footer": {
+    "copyright": "© StockSpace. Tous droits réservés."
+  }
+}
